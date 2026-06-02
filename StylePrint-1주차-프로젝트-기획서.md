@@ -3,7 +3,7 @@
 ## 서비스명
 
 StylePrint
-<img width="1045" height="590" alt="스크린샷 2026-06-02 오후 6 51 12" src="https://github.com/user-attachments/assets/9be44c5b-d390-4b86-8a14-63b03a95bdff" />
+<img width="522" height="295" alt="스크린샷 2026-06-02 오후 6 51 12" src="https://github.com/user-attachments/assets/9be44c5b-d390-4b86-8a14-63b03a95bdff" />
 
 ## 서비스 주제
 
