@@ -10,6 +10,10 @@ StylePrint는 UI 레퍼런스 스크린샷에서 디자인 특징을 추출하�
 
 - [2주차 기술 요구사항 실행 계획](StylePrint-2주차-기술-요구사항)
 
+## 3주차 산출물
+
+- [3주차 Task 및 Issue 정리](StylePrint-3주차-Task-및-Issue-정리)
+
 ## 운영 원칙
 
 - 개발 Task는 GitHub Issue로 관리한다.
